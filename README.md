@@ -1,4 +1,4 @@
-# Structure-Centric Event Representation for Event-Mask-Annotation-Free Instance Segmentation
+# Structure-Centric Event Representation for Event-Mask-Annotation-Free Instance Segmentation （AAAI 2027）
 
 This repository contains the official implementation for our EMAF instance segmentation framework for event cameras. The framework leverages a Structure-Aware Representation and cross-modal distillation from RGB-based foundation models (e.g., SAM) without requiring annotated event data.
 
